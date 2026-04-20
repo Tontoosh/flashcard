@@ -1,0 +1,5 @@
+# Example flashcards
+Capital of Mongolia|Ulaanbaatar
+2 + 2|4
+Java build tool used in this assignment|Maven
+Interface for ordering cards|CardOrganizer
